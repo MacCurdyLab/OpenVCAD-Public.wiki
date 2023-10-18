@@ -22,6 +22,10 @@ The voxel preview renders the design as a set of 3D-voxels. The design is compil
 #### Iso-surface Preview
 Another method to visualize the design is as a iso-surface. This mode first compiles the design into voxels. Then the voxel grid is converted into a triangulated surface mesh using the [marching cubes algorithm](https://en.wikipedia.org/wiki/Marching_cubes). This mode requires a larger upfront investment in time to initially render, however yields much better frame rates with design comprised of many voxels. You can render with this mode using: `View->Render Iso Surface`
 
+#### Ray-traced Preview
+This is the best way to visualize objects with transparency. This method uses a sparse-voxel ray-tracer to draw objects in real-time. It also provides transparency, animation, and lighting controls. Depending on your GPU, you can select from various real-time performance profiles. This method is faster than the voxel preview.
+> **NOTE:** The ray-traced preview requires an NVIDIA CUDA capable GPU.
+
 ## Export a Design
 Once you have completed your design, you will need to export it to a format accepted by multi-material 3D-printers. OpenVCAD supports two primary method for exporting design.
 
@@ -34,3 +38,6 @@ The PNG Stack export dialog can be opened using `Export->PNG Stack` in the menub
 
 #### OpenVDB Grids
 OpenVCAD design can also be compiled into OpenVDB grids using `Export->VDB File`. This will create a single file that contains two 3D-grids: 1. a scalar field level-set that represents the geometry of the iso-surface, and 2. a grid that contains the material values for the geometry.
+
+#### Abaqus INP Mesh
+Please contact Charles Wade at [charles.wade@colorado.edu](mailto:charles.wade@colorado.edu) for more information.
