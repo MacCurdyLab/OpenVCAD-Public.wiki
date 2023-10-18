@@ -9,7 +9,7 @@ Pre-compiled binaries of the OpenVCAD compiler can be found in [releases](https:
 2. Standalone command-line application that compiles `.VCAD` scripts into PNG stacks, [OpenVDB](https://www.openvdb.org/) grids, or binary voxel files.
 
 #### Building from Source
-See [building instructions](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Building-Instructions) for more information.
+See [Contributing to OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Contributing)
 
 ## Getting Started
 1. [Conceptual Overview](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Conceptual-Overview)
