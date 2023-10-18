@@ -7,7 +7,7 @@ root((-5, -5, -5), (5, 5, 5), (0.25, 0.25, 0.25))
 }
 ```
 
-Similarly, [multi-material nodes](https://github.com/MacCurdyLab/OpenVCAD/wiki/Material-Nodes) can be used to create design that vary material composition over space. The example bellow shows the same sphere with a 80/20 flexible/ stiff composition. 
+Similarly, [multi-material nodes](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Material-Nodes) can be used to create design that vary material composition over space. The example bellow shows the same sphere with a 80/20 flexible/ stiff composition. 
 ```
 root((-5, -5, -5), (5, 5, 5), (0.25, 0.25, 0.25))
 {

@@ -17,7 +17,7 @@ root((-5, -5, -5), (5, 5, 5), (0.05, 0.05, 0.05))
 ![Simple VCAD Object Example](images/simple_example.png)
 
 ### Coordinate Systems
-OpenVCAD supports cartesian, cylindrical, and spherical coordinates systems in all expressions. See [Coordinate Systems](https://github.com/MacCurdyLab/OpenVCAD/wiki/Coordinate-Systems) for more information.
+OpenVCAD supports cartesian, cylindrical, and spherical coordinates systems in all expressions. See [Coordinate Systems](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Coordinate-Systems) for more information.
 
 ### Units
 OpenVCAD assumes that all distances are in `mm` and angles are in `degrees`.
@@ -38,9 +38,9 @@ Here, the `MIN` and `MAX` values form the range in real world coordinates the sa
 
 #### Other Nodes
 OpenVCAD's three node types are documented in the following pages:
-1. [Geometric Primitive Nodes](https://github.com/MacCurdyLab/OpenVCAD/wiki/Geometric-Primitive-Nodes): provides an overview of the geometric primitives (leaf nodes) that can be used in OpenVCAD
-2. [Composition Nodes](https://github.com/MacCurdyLab/OpenVCAD/wiki/Composition-Nodes): provides an overview of the composition nodes (transforms & boolean operations) that can be used in OpenVCAD
-3. [Material Nodes](https://github.com/MacCurdyLab/OpenVCAD/wiki/Material-Nodes): provides an overview of the material nodes (convolution & functional grading) that can be used in OpenVCAD
+1. [Geometric Primitive Nodes](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Geometric-Primitive-Nodes): provides an overview of the geometric primitives (leaf nodes) that can be used in OpenVCAD
+2. [Composition Nodes](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Composition-Nodes): provides an overview of the composition nodes (transforms & boolean operations) that can be used in OpenVCAD
+3. [Material Nodes](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Material-Nodes): provides an overview of the material nodes (convolution & functional grading) that can be used in OpenVCAD
 
 ### Comments
 OpenVCAD uses C-style comments. `//` are used for single line comments and `/* */` are used for multi-line comments.

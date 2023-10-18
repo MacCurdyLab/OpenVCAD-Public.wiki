@@ -4,25 +4,25 @@ OpenVCAD is volumetric multi-material modeling language and compiler developed b
 ## Installing OpenVCAD
 OpenVCAD can be either installed from precompiled binaries for your system, or built from source. 
 #### Pre-compiled OpenVCAD binaries
-Pre-compiled binaries of the OpenVCAD compiler can be found in [releases](https://github.com/MacCurdyLab/OpenVCAD/releases). These include two versions:
+Pre-compiled binaries of the OpenVCAD compiler can be found in [releases](https://github.com/MacCurdyLab/OpenVCAD-Public/releases). These include two versions:
 1. IDE-like program with UI and OpenGL-based rendering preview
 2. Standalone command-line application that compiles `.VCAD` scripts into PNG stacks, [OpenVDB](https://www.openvdb.org/) grids, or binary voxel files.
 
 #### Building from Source
-See [building instructions](https://github.com/MacCurdyLab/OpenVCAD/wiki/Building-Instructions) for more information.
+See [building instructions](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Building-Instructions) for more information.
 
 ## Getting Started
-1. [Conceptual Overview](https://github.com/MacCurdyLab/OpenVCAD/wiki/Conceptual-Overview)
-2. [GUI Application Documentation](https://github.com/MacCurdyLab/OpenVCAD/wiki/GUI-Application-Documentation)
-3. [Material Definition Files](https://github.com/MacCurdyLab/OpenVCAD/wiki/Material-Definition-Files)
-3. [OpenVCAD Modeling Language Documentation](https://github.com/MacCurdyLab/OpenVCAD/wiki/Language-Documentation)
+1. [Conceptual Overview](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Conceptual-Overview)
+2. [GUI Application Documentation](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/GUI-Application-Documentation)
+3. [Material Definition Files](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Material-Definition-Files)
+3. [OpenVCAD Modeling Language Documentation](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Language-Documentation)
 
 ## Gallery and Results
-See [gallery and results page](https://github.com/MacCurdyLab/OpenVCAD/wiki/Gallery) for examples of OpenVCAD scripts and runtime results.
+See [gallery and results page](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Gallery) for examples of OpenVCAD scripts and runtime results.
 
 ## Advanced Topics
-1. [OpenVCAD Command Line Application](https://github.com/MacCurdyLab/OpenVCAD/wiki/Command-Line-Application)
-2. [Lattice Structures](https://github.com/MacCurdyLab/OpenVCAD/wiki/Lattice-Structures)
-3. [Contributing to OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD/wiki/Contributing)
+1. [OpenVCAD Command Line Application](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Command-Line-Application)
+2. [Lattice Structures](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Lattice-Structures)
+3. [Contributing to OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Contributing)
 
 

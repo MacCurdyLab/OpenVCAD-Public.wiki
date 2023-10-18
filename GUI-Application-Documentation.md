@@ -7,7 +7,7 @@ The OpenVCAD IDE is comprised of 3 primary panels: a code editor, a render previ
 
 > See numbers on image above for corresponding actions
 1. Use the Code Editor window to write a `.VCAD` script for a particular design
-2. Select a material configuration file that contains matching names for the material you used in your deisgn. See [Material Definition Files](https://github.com/MacCurdyLab/OpenVCAD/wiki/Material-Definition-Files) for more info on the file structure.
+2. Select a material configuration file that contains matching names for the material you used in your deisgn. See [Material Definition Files](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Material-Definition-Files) for more info on the file structure.
 > Note: You can use `File->Open Material Configs Directory` to add/ edit material files.
 3. In the menu-bar click on `View->Render Voxels` to compile and view the file.
 4. If there is an error compiling your design, an error message will appear in the Error Console.
