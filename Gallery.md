@@ -1,5 +1,5 @@
 
-# Benchmarks
+# Benchmark Objects
 ![Render of benchmarking objects (a though d)](images/benchmarking_composite.png)
 
 a. shows a mesh node that is graded with two materials
