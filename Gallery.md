@@ -10,13 +10,7 @@ c. shows a soft actuator that consists of a functional geometry node and graded 
 
 d. shows a mug that is designed using multiple functional geometry nodes and boolean operations
 
-### Timing Results
-|   **Example**    	   | **Object  Size (mm)** 	|      **Voxels**     	| **Evaluation Time (s)** 	| **Slicing Time (s)** 	| **Voxels per second** 	|
-|:--------------------:|:---------------------:	|:-------------------:	|:-----------------------:	|:--------------------:	|:---------------------:	|
-| OpenVCAD Text (a) 	  |      140 x 7 x 28     	| $2.8 \times 10^{8}$ 	|            21           	|           7          	|  $1.0 \times 10^{7}$  	|
-|  Screwdriver (b)  	  |     22 x 144 x 22     	| $6.7 \times 10^{8}$ 	|            97           	|          15          	|  $5.9 \times 10^{6}$  	|
-| Soft  Actuator (c) 	 |      48 x 48 x 75     	| $1.8 \times 10^{9}$ 	|           251           	|          41          	|  $6.3 \times 10^{6}$  	|
-|    Mug (d)      	    |      96 x 63 x 90     	| $5.6 \times 10^{9}$ 	|           836           	|          120         	|  $5.9 \times 10^{6}$  	|
+> See the [full paper](https://doi.org/10.1016/j.addma.2023.103912) for more detail
 
 # Case Studies
 ## Functionally Graded Gyroidal Wing
