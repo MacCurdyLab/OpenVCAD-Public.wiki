@@ -21,7 +21,7 @@ d. shows a mug that is designed using multiple functional geometry nodes and boo
 # Case Studies
 ## Functionally Graded Gyroidal Wing
 OpenVCAD's functional geometry node is well suited to express triply periodic geometry like the gyroid pattern in the figure below. Functional patterns can be clipper with a boundary mesh to form infill patterns. Additionally, geometric features can be parameterized on spatial location. In the below example, the unit cell size is linearly decreased along the x-axis. The example was generated using 8 line OpenVCAD script.  
-![Network and render of gyroidal wing](documentation/wing_network.png)
+![Network and render of gyroidal wing](images/wing_network.png)
 ```
 root((-23, -5, -1), (23, 5, 3), (0.05, 0.05, 0.05)){
 	fgrade(["0.021739 * x + 0.5", "-0.021739 * x + 0.5"], ["red", "blue"], "prob"){
