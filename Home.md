@@ -1,4 +1,7 @@
 ![Simple VCAD Object Example](images/open_vcad_text.png)
+
+DOI: [10.1016/j.addma.2023.103912](https://doi.org/10.1016/j.addma.2023.103912)
+
 OpenVCAD is volumetric multi-material modeling language and compiler developed by the [Matter Assembly Computation Lab](https://www.matterassembly.org/) at the University of Colorado Boulder. OpenVCAD is an automatable volumetric design framework that can fully leverage multi-material fabrication. OpenVCAD provides a scriptable suite of constructive solid geometry and functional design methods that enable the representation of complex objects with hundreds of materials. OpenVCAD allows for full spatial control over the material composition of an object. Additionally, it provides functional grading and convolutional blending techniques to generate parts with dynamic mechanical characteristics. This research tool is intended to be used for the design and development of new meta-materials, digital allows, and compliant mechanisms.
 
 ## Installing OpenVCAD
