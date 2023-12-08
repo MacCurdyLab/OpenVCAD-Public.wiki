@@ -23,9 +23,18 @@ See [Contributing to OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public/wi
 ## Gallery and Results
 See [gallery and results page](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Gallery) for examples of OpenVCAD scripts and runtime results.
 
+## Reporting Bugs
+Please report bugs to the [Issues tab](https://github.com/MacCurdyLab/OpenVCAD-Public/issues) on this repository.
+
 ## Advanced Topics
 1. [OpenVCAD Command Line Application](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Command-Line-Application)
 2. [Lattice Structures](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Lattice-Structures)
 3. [Contributing to OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public/wiki/Contributing)
 
+
+## Licensing
+The compiled version of OpenVCAD on this repository strictly prohibits commercial use. If you are interested in using OpenVCAD commercially, please contact Robert MacCurdy and Charles Wade at: maccurdy@colorado.edu and charles.wade@colorado.edu to discuss licensing options.
+
+## Contact
+Any other issues or inquires can be directed to Charles Wade: charles.wade@colorado.edu
 
