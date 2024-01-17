@@ -4,7 +4,7 @@ OpenVCAD can be built into a standalone command-line application that can be use
 ## Basic Usage
 The command line OpenVCAD can be used as following:
 ```
-./openvcad_cli <.vcad filename> -o <directory for output> -m <path/to/materials.json file> --slice
+./VCAD_Studio_cli <.vcad filename> -o <directory for output> -m <path/to/materials.json file> --slice
 ```
 This command will open a `.VCAD` script file and slice it into PNG stacks using the supplied material definition file.
 
@@ -35,6 +35,7 @@ Options:
   --vdb, --openvdb                        Export the input file as a VDB file
   --binvox, --binary                      Export the input file as a binary
                                           voxel file
+  --mesh                                  Export the input file as a mesh file
 
 Arguments:
   input_file                              The input file to slice
