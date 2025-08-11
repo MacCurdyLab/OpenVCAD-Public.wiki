@@ -17,7 +17,7 @@ Fill out the new variable like so. The path should match where you installed Pyt
 ![image.png](images/image%205.png)
 
 ### Step 2: Install OpenVCAD (Windows)
-[Download OpenVCAD from here.](https://github.com/MacCurdyLab/openvcad-developer-dev/releases)
+[Download OpenVCAD from here.](https://github.com/MacCurdyLab/OpenVCAD-Public/releases)
 
 Extract the zip to a folder of your choosing. Inside will be two sub folders: `libvcad` and `studio`. The `libvcad` folder contains OpenVCAD core and the Python library. `studio` contains the actual OpenVCAD Studio program. 
 
@@ -32,7 +32,7 @@ The macOS version of OpenVCAD Studio is currently a development release. It is n
 
 **Follow the instructions below to install VCAD Studio on macOS and apply the necessary workaround:**
 
-1. Download the `.dmg` file from the [latest release on GitHub](https://github.com/MacCurdyLab/openvcad-developer-dev/releases).
+1. Download the `.dmg` file from the [latest release on GitHub](https://github.com/MacCurdyLab/OpenVCAD-Public/releases).
 2. Open the `.dmg` file. A window will appear — drag `VCAD_Studio.app` into the Applications folder.
 3. Open Terminal and navigate to the Applications folder:`cd /Applications/`
 4. Run the following command to remove the quarantine flag (added by your web browser):`xattr -d com.apple.quarantine VCAD_Studio.app`

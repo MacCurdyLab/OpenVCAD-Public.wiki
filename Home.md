@@ -1,7 +1,7 @@
 ## Getting Started
-[[Installing OpenVCAD Studio]]
-[[Getting Started with OpenVCAD]]
-[[Math Expression Documentation]]
+- [[Installing OpenVCAD Studio]]
+- [[Getting Started with OpenVCAD]]
+- [[Math Expression Documentation]]
 
 ## Reporting Issues and Getting Help
 There are two options for getting help:
