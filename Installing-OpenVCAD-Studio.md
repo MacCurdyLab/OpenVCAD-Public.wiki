@@ -31,7 +31,7 @@ To start the program navigate to `studio` and find `VCAD_Studio.exe` to run. Not
 The macOS version of OpenVCAD Studio is currently a development release. It is not signed with a full Apple certificate and may trigger security warnings.
 
 **Follow the instructions below to install VCAD Studio on macOS and apply the necessary workaround:**
-
+> Note: OpenVCAD requires Python 3.13 to be installed via `brew install python@3.13`
 1. Download the `.dmg` file from the [latest release on GitHub](https://github.com/MacCurdyLab/OpenVCAD-Public/releases).
 2. Open the `.dmg` file. A window will appear — drag `VCAD_Studio.app` into the Applications folder.
 3. Open Terminal and navigate to the Applications folder:`cd /Applications/`
