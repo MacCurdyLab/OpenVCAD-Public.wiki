@@ -11,8 +11,6 @@ There are two options for getting help:
 ## pyvcad Documentation
 [The current documentation for the `pyvcad` library  can be found here.](https://matterassembly.org/pyvcad) This should be your handbook when you need to know what nodes OpenVCAD provides and the syntax to use in code.
 
-## Updates
-[The newest version of OpenVCAD can always be downloaded from here.](https://github.com/MacCurdyLab/OpenVCAD-Public/releases) Under the “Assets” tab of a release.
-
 ## Useful Links
+[OpenVCAD on PyPi](https://pypi.org/project/OpenVCAD/)
 [OpenVCAD Website](https://matterassembly.org/openvcad)
