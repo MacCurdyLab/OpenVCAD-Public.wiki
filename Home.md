@@ -9,11 +9,10 @@ There are two options for getting help:
 2. [GitHub Issue:  **For more detailed issues.** To report a bug with OpenVCAD, please go to the GitHub repo “Issue” tab](https://github.com/MacCurdyLab/OpenVCAD-Public/issuess) and open a new Issue. Use the “Bug / Issue report” template.
 
 ## pyvcad Documentation
-[The current documentation for the pyvcad library (the library used to design objects in VCAD Studio) can be found here.](https://matterassembly.org/openvcad-developer-dev/) This should be your handbook when you need to know what nodes OpenVCAD provides and the syntax to use in code.
+[The current documentation for the `pyvcad` library  can be found here.](https://matterassembly.org/pyvcad) This should be your handbook when you need to know what nodes OpenVCAD provides and the syntax to use in code.
 
 ## Updates
-The newest version of OpenVCAD can always be downloaded from [PyPi](https://pypi.org/project/OpenVCAD/).
+[The newest version of OpenVCAD can always be downloaded from here.](https://github.com/MacCurdyLab/OpenVCAD-Public/releases) Under the “Assets” tab of a release.
 
 ## Useful Links
-[`pyvcad` documentation](https://matterassembly.org/pyvcad)
 [OpenVCAD Website](https://matterassembly.org/openvcad)
