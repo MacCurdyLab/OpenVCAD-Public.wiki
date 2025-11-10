@@ -256,10 +256,13 @@ viz.Render(root, materials) # Render as usual
 viz.Export(root, materials)
 ```
 
-> You can export your designs to various formats be calling: viz.Export(root, materials)
+> You can export your designs to various formats by calling: viz.Export(root, materials)
 
 ![6_functional_grade.png](images/bef8a4e4-189b-4bbb-b79e-5b43319b2a83.png)
 
 # Next Steps
+You now have a basic understand of how OpenVCAD works. Here are some next steps:
+1. [Explore our examples](https://github.com/MacCurdyLab/OpenVCAD-Public/tree/main/examples)
+2. [Read some of our papers on OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public#publications)
+3. [Reference the `pyvcad` documentation](https://matterassembly.org/pyvcad)
 
-You now have a basic understand of how OpenVCAD works. Try to design some object on your own.
