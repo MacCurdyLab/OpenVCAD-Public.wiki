@@ -1,4 +1,4 @@
 - [[Home]]
-- [[Installing OpenVCAD Studio]]
+- [Installing OpenVCAD](https://github.com/MacCurdyLab/OpenVCAD-Public/tree/main/examples/project_example)
 - [[Getting Started with OpenVCAD]]
 - [[Math Expression Documentation]]
