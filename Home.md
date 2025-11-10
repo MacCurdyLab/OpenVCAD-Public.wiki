@@ -12,7 +12,8 @@ There are two options for getting help:
 [The current documentation for the pyvcad library (the library used to design objects in VCAD Studio) can be found here.](https://matterassembly.org/openvcad-developer-dev/) This should be your handbook when you need to know what nodes OpenVCAD provides and the syntax to use in code.
 
 ## Updates
-[The newest version of OpenVCAD can always be downloaded from here.](https://github.com/MacCurdyLab/OpenVCAD-Public/releases) Under the “Assets” tab of a release.
+The newest version of OpenVCAD can always be downloaded from [PyPi](https://pypi.org/project/OpenVCAD/).
 
 ## Useful Links
+[`pyvcad` documentation](https://matterassembly.org/pyvcad)
 [OpenVCAD Website](https://matterassembly.org/openvcad)
